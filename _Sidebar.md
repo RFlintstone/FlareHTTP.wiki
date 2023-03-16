@@ -14,7 +14,7 @@
 * Soon
 
 ### More
-* Supported Versions
+* [Supported Versions](https://github.com/RFlintstone/FlareHTTP/security/policy)
 * [Apache-2.0 license](https://github.com/RFlintstone/FlareHTTP/blob/main/LICENSE)
 
 
