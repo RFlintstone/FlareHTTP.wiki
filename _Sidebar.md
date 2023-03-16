@@ -1,8 +1,8 @@
 ### Installation & Configuration
-* Home
-* Troubleshooting
-* How to Install
-* How to update
+* [Home](https://github.com/RFlintstone/FlareHTTP/wiki)
+* [Troubleshooting](https://github.com/RFlintstone/FlareHTTP/wiki/Troubleshooting)
+* [How to Install](https://github.com/RFlintstone/FlareHTTP/wiki/Installation)
+* [How to update](https://github.com/RFlintstone/FlareHTTP/wiki/Updating)
 
 ### Features
 * Soon
