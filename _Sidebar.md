@@ -5,7 +5,7 @@
 * [How to update](https://github.com/RFlintstone/FlareHTTP/wiki/Updating)
 
 ### Features
-* Soon
+* [Routes](https://github.com/RFlintstone/FlareHTTP/wiki/Routes)
 
 ### Integrations
 * Soon
