@@ -8,7 +8,9 @@
 * [Routes](https://github.com/RFlintstone/FlareHTTP/wiki/Routes)
 
 ### Integrations
-* Soon
+* [Express](https://github.com/RFlintstone/FlareHTTP/wiki/Integrations#express)
+* [Express-Nunjucks](https://github.com/RFlintstone/FlareHTTP/wiki/Integrations#express-nunjucks)
+* [Firebase-Admin](https://github.com/RFlintstone/FlareHTTP/wiki/Integrations#firebase-admin)
 
 ### Development & Contributions
 * Soon
