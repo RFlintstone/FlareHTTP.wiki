@@ -30,3 +30,7 @@ npm start           # Development environment
 npm run production  # Production environment
 ```
 
+### ‼️Environment file
+Make sure you have set up the `.env` correctly in both cases. <br>
+For both the Docker and non-Docker installation, you need to copy `.env.example` manually and rename it to `.env`. <br>
+By default the `.env.example` file is setup to run FlareHTTP on `127.0.0.1:8080` with views and the API endpoints enabled. 
