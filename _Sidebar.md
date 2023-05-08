@@ -13,7 +13,7 @@
 * [Firebase-Admin](https://github.com/RFlintstone/FlareHTTP/wiki/Integrations#firebase-admin)
 
 ### Development & Contributions
-* Soon
+* [RFlintstone](https://github.com/RFlintstone) (Owner Repository)
 
 ### More
 * [Supported Versions](https://github.com/RFlintstone/FlareHTTP/security/policy)
