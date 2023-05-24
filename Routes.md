@@ -35,4 +35,15 @@ with JSON body:
         }
     }
 ```
-**Note** You can update an existing collection by POSTing the body on ``/api/v1/insert`` with an existing collection id. 
+**Notes** 
+1) You can update an existing collection by POSTing the body on ``/api/v1/insert`` with an existing collection id.
+2) If you update an existing collection with an existing collection id you dont need to provide the whole body, only the parts you want to update. - The timestamp will be updated automatically. An example would be:
+```
+    {
+        "name":"data",
+        "id":"newCollectionID",
+        "body": {
+            "balance": 2000
+        }
+    }
+```
