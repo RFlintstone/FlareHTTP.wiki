@@ -29,7 +29,9 @@ with JSON body:
             "last_name": "a_last_name",
             "age": 101,
             "email": "an_email",
-            "iban": "an_iban_number"
+            "iban": "an_iban_number",
+            "pin": 1234,
+            "balance": 3000
         }
     }
 ```
