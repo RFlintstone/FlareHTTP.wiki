@@ -35,4 +35,4 @@ with JSON body:
         }
     }
 ```
-**Note** you can update an existing collection by using an existing collection id. 
+**Note** You can update an existing collection by POSTing the body on ``/api/v1/insert`` with an existing collection id. 
