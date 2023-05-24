@@ -35,3 +35,4 @@ with JSON body:
         }
     }
 ```
+**Note** you can update an existing collection by using an existing collection id. 
